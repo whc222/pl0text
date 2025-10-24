@@ -1,0 +1,46 @@
+/*
+ * 综合功能测试 - 增强功能组合
+ * 
+ * 测试目标：
+ * 1. 注释功能与程序逻辑结合
+ * 2. 浮点数与取余运算结合
+ * 3. 大小写转换与各种语法结合
+ * 4. 多种增强功能的综合使用
+ * 
+ * 预期结果：
+ * - 注释被正确跳过
+ * - 浮点数处理正常
+ * - 取余运算正确
+ * - 大小写转换正常
+ */
+// 综合测试所有增强功能
+CONST PI = 3.14159;
+VAR radius, area, remainder;
+
+/* 这是一个综合测试程序
+   测试所有新增功能 */
+
+BEGIN
+  // 测试浮点数
+  radius := 7.5;
+  area := PI * radius;
+  WRITE(area);
+  
+  // 测试取余运算
+  remainder := 17 % 4;  // 17 % 4 = 1
+  WRITE(remainder);
+  
+  // 测试字符串
+  "Testing string output";
+  "Multi\nLine\nString";
+  
+  // 测试复杂表达式
+  area := (radius * 2) % 3;
+  WRITE(area);
+  
+  // 测试大小写混合
+  VAR temp;
+  temp := 100;
+  area := temp % 7;  // 100 % 7 = 2
+  WRITE(area)
+END.

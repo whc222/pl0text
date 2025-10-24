@@ -1,0 +1,44 @@
+/*
+ * 综合功能测试 - 语法功能组合
+ * 
+ * 测试目标：
+ * 1. 数组与for循环结合
+ * 2. if-else与数组操作结合
+ * 3. 复杂程序结构处理
+ * 4. 多种语法特性的综合使用
+ * 
+ * 预期结果：
+ * - 数组初始化: numbers[0]=5, numbers[1]=4, numbers[2]=3, numbers[3]=2, numbers[4]=1
+ * - 冒泡排序后: numbers[0]=1, numbers[1]=2, numbers[2]=3, numbers[3]=4, numbers[4]=5
+ * - 输出排序后的数组: 1, 2, 3, 4, 5
+ */
+// 综合测试所有新功能
+const max = 10;
+array numbers[5] of integer;
+var i, j, temp;
+
+begin
+  // 初始化数组
+  for i := 0 to 4 do
+    numbers[i] := 5 - i;
+    
+  // 冒泡排序
+  for i := 0 to 3 do
+  begin
+    for j := 0 to 3 - i do
+    begin
+      if numbers[j] > numbers[j + 1] then
+      begin
+        temp := numbers[j];
+        numbers[j] := numbers[j + 1];
+        numbers[j + 1] := temp
+      end
+      else
+        write(0)  // 不需要交换
+    end
+  end;
+  
+  // 输出排序后的数组
+  for i := 0 to 4 do
+    write(numbers[i])
+end.

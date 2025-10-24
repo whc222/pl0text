@@ -1,0 +1,32 @@
+/*
+ * 语法功能测试 - else分支支持
+ * 
+ * 测试目标：
+ * 1. if-else条件语句结构
+ * 2. 条件表达式处理
+ * 3. then和else分支执行
+ * 4. 跳转指令生成
+ * 
+ * 预期结果：
+ * - 第一个if: a > 5 为真，输出 1
+ * - 第二个if: a < 5 为假，输出 3
+ */
+// 测试else分支功能
+const a = 10;
+var b;
+
+begin
+  if a > 5 then
+    b := 1
+  else
+    b := 0;
+  
+  write(b);
+  
+  if a < 5 then
+    b := 2
+  else
+    b := 3;
+    
+  write(b)
+end.

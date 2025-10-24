@@ -1,0 +1,28 @@
+/*
+ * 语义分析测试程序
+ * 
+ * 测试目标：
+ * 1. 类型检查功能
+ * 2. 变量使用检查
+ * 3. 作用域规则检查
+ * 4. 语义错误检测
+ */
+const a = 10;
+var b, c;
+var unused_var;  // 未使用的变量
+
+begin
+  b := a + 5;     // 类型兼容的运算
+  c := b * 2;     // 变量使用
+  
+  // 测试作用域
+  if b > 10 then
+  begin
+    var local_var;
+    local_var := 20;
+    c := local_var
+  end;
+  
+  write(c)
+end.
+

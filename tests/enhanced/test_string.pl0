@@ -1,0 +1,32 @@
+/*
+ * 增强功能测试 - 字符串支持
+ * 
+ * 测试目标：
+ * 1. 字符串常量识别
+ * 2. 转义字符处理
+ * 3. 字符串输出功能
+ * 4. 字符串与程序逻辑的结合
+ * 
+ * 预期结果：
+ * - 字符串被正确识别
+ * - 转义字符被正确处理
+ * - 输出 5
+ */
+// 测试字符串功能
+const message = "Hello";
+var count;
+
+begin
+  count := 5;
+  
+  // 测试字符串输出
+  "Hello World";
+  "This is a test";
+  
+  // 测试转义字符
+  "Line 1\nLine 2";
+  "Tab\tTest";
+  "Quote\"Test";
+  
+  write(count)
+end.
